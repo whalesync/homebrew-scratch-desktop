@@ -1,8 +1,8 @@
 cask "scratch-desktop" do
-  version "1.0.155"
-  sha256 "176e487ce28158ee0deb605f6ba7cc924fac573ba1afe0d53f3461c52937ac63"
+  version "1.0.156"
+  sha256 "9d0d189c79187f3cfe7dc24bb6444832873104c305f0bb16c6790421afc510a0"
 
-  url "https://github.com/whalesync/scratch-desktop/releases/download/v1.0.155/Scratch-1.0.155-arm64.zip"
+  url "https://github.com/whalesync/scratch-desktop/releases/download/v1.0.156/Scratch-1.0.156-arm64.zip"
   name "Scratch Desktop"
   desc "Scratch content management desktop app"
   homepage "https://github.com/whalesync/scratch-desktop"
