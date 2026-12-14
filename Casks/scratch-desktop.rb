@@ -7,6 +7,8 @@ cask "scratch-desktop" do
   desc "Scratch content management desktop app"
   homepage "https://github.com/whalesync/scratch-desktop"
 
+  disable! date: "2026-12-11", because: "is no longer distributed"
+
   depends_on arch: :arm64
 
   app "Scratch.app"
